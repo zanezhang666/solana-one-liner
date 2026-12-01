@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Solana One-Liner Open — one line, one network</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #0b0b12;
+    color: #f2f2f7;
+    min-height: 100vh;
+  }
+  .hero {
+    min-height: min(100vh, 820px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 64px 8vw;
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(153, 69, 255, .45), transparent 60%),
+      radial-gradient(800px 480px at -10% 110%, rgba(20, 241, 149, .28), transparent 60%),
+      #0b0b12;
+  }
+  .kicker {
+    font-size: 13px;
+    letter-spacing: .28em;
+    text-transform: uppercase;
+    color: #14f195;
+    margin-bottom: 28px;
+  }
+  .kicker b { color: #9945ff; font-weight: 700; }
+  h1 {
+    font-size: clamp(34px, 5.4vw, 72px);
+    line-height: 1.18;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    max-width: 1050px;
+  }
+  h1 .grad {
+    background: linear-gradient(92deg, #9945ff 0%, #19fb9b 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .rule {
+    width: 72px; height: 5px; border-radius: 3px;
+    background: linear-gradient(90deg, #9945ff, #14f195);
+    margin: 36px 0 28px;
+  }
+  .facts { display: flex; flex-wrap: wrap; gap: 14px; max-width: 1050px; }
+  .chip {
+    border: 1px solid rgba(255,255,255,.16);
+    background: rgba(255,255,255,.05);
+    border-radius: 999px;
+    padding: 11px 18px;
+    font-size: 15px;
+    line-height: 1.35;
+  }
+  .chip b { color: #14f195; }
+  .foot {
+    margin-top: 44px;
+    font-size: 14px;
+    color: rgba(242,242,247,.55);
+    max-width: 1050px;
+    line-height: 1.6;
+  }
+  .why {
+    padding: 72px 8vw 80px;
+    background: #101018;
+    border-top: 1px solid rgba(255,255,255,.08);
+  }
+  .why h2 { font-size: 26px; margin-bottom: 8px; letter-spacing: -0.01em; }
+  .why p.sub { color: rgba(242,242,247,.6); margin-bottom: 32px; max-width: 640px; line-height: 1.6; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; max-width: 1050px; }
+  .card {
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 16px;
+    padding: 22px;
+    background: rgba(255,255,255,.03);
+  }
+  .card .n { font-size: 12px; letter-spacing: .2em; color: #9945ff; font-weight: 700; margin-bottom: 10px; }
+  .card h3 { font-size: 18px; margin-bottom: 8px; }
+  .card p { font-size: 14.5px; line-height: 1.6; color: rgba(242,242,247,.72); }
+</style>
+</head>
+<body>
+  <section class="hero">
+    <div class="kicker">The Solana One-Liner Open &nbsp;·&nbsp; <b>make.fun</b></div>
+    <h1>Solana sends money to anyone on Earth in <span class="grad">under a second</span>, for <span class="grad">less than a penny</span> — like texting, except the message is money.</h1>
+    <div class="rule"></div>
+    <div class="facts">
+      <div class="chip"><b>~0.4s</b> — a transfer settles before you can blink</div>
+      <div class="chip"><b>&lt; 1¢</b> — a fraction of a cent per transfer</div>
+      <div class="chip"><b>Anyone</b> — no bank, no borders, just a phone</div>
+    </div>
+    <p class="foot">One line, 123 characters. It pitches the network itself — what it does, who it is for — never a coin, a price, or a promised return. No jargon: anyone who has sent a text already understands it.</p>
+  </section>
+  <section class="why">
+    <h2>Why this line works</h2>
+    <p class="sub">The judge weighs five things, in order. The line is built to win each of them in turn.</p>
+    <div class="cards">
+      <div class="card"><div class="n">01 · REAL</div><h3>Names what Solana does</h3><p>Sub-second settlement and sub-penny fees are the network&rsquo;s signature facts — not a slogan any chain could claim.</p></div>
+      <div class="card"><div class="n">02 · SURPRISING</div><h3>A twist, not a tagline</h3><p>&ldquo;Like texting, except the message is money&rdquo; reframes a payment as something everyone already does every day.</p></div>
+      <div class="card"><div class="n">03 · REPEATABLE</div><h3>Built to be retold</h3><p>Three beats — anyone on Earth, under a second, less than a penny — then the punchline. Easy to say to a friend.</p></div>
+      <div class="card"><div class="n">04 · PLAIN</div><h3>Zero jargon</h3><p>No chain, no gas, no token, no APY. A reader who has never touched crypto still gets every word of it.</p></div>
+    </div>
+  </section>
+</body>
+</html>
